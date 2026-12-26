@@ -1,0 +1,6 @@
+{
+  "name": "TIVORIQ",
+  "description": "TIVORIQ — Futuristic precision stopwatch with metallic chronograph dial, digital & analog modes, lap analytics, CSV export, sound effects, and dual themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
